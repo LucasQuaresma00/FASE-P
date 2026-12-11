@@ -1,0 +1,77 @@
+{
+ "descricao": "Cenário IMPOSSÍVEL: limite de 5 kW, mas o chuveiro consome 5,5 kW.",
+ "tarifa": {
+  "fora_ponta": 0.84514,
+  "intermediario": 1.41108,
+  "ponta": 2.18303,
+  "faixas": [
+   {
+    "posto": "intermediario",
+    "ini_min": 840,
+    "fim_min": 930
+   },
+   {
+    "posto": "ponta",
+    "ini_min": 930,
+    "fim_min": 1080
+   }
+  ]
+ },
+ "limite_potencia_w": 5000,
+ "equipamentos": [
+  {
+   "id": "geladeira",
+   "nome": "Geladeira",
+   "potencia_w": 61,
+   "categoria": "fixo"
+  },
+  {
+   "id": "maquina_lavar",
+   "nome": "Máquina de lavar",
+   "potencia_w": 207,
+   "duracao_min": 90,
+   "janela_ini_min": 480,
+   "janela_fim_min": 1320,
+   "habitual_inicio_min": 960
+  },
+  {
+   "id": "secadora",
+   "nome": "Secadora",
+   "potencia_w": 1500,
+   "duracao_min": 60,
+   "janela_ini_min": 480,
+   "janela_fim_min": 1320,
+   "habitual_inicio_min": 1050
+  },
+  {
+   "id": "ar_condicionado",
+   "nome": "Ar-condicionado",
+   "potencia_w": 1065,
+   "duracao_min": 240,
+   "janela_ini_min": 900,
+   "janela_fim_min": 1380,
+   "habitual_inicio_min": 1050
+  },
+  {
+   "id": "chuveiro",
+   "nome": "Chuveiro",
+   "potencia_w": 5500,
+   "duracao_min": 30,
+   "janela_ini_min": 960,
+   "janela_fim_min": 1260,
+   "habitual_inicio_min": 1020
+  }
+ ],
+ "incompativeis": [
+  [
+   "ar_condicionado",
+   "chuveiro"
+  ]
+ ],
+ "precedencias": [
+  [
+   "maquina_lavar",
+   "secadora"
+  ]
+ ]
+}
